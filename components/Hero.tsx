@@ -50,7 +50,7 @@ const Hero: FC = () => {
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentIndex((prevIndex) =>
-        prevIndex === images.length - 1 ? 0 : prevIndex + 1
+        prevIndex === images.length - 1 ? 0 : prevIndex + 1,
       );
     }, 5000);
 
@@ -100,7 +100,7 @@ const Hero: FC = () => {
           animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           transition={{ delay: 0.1, duration: 0.8, ease: "easeOut" }}
         >
-          Fotógrafo de bodas
+          Fotógrafo de bodas en Torreón y destino
         </motion.h1>
         <motion.h2
           className={`text-clamp-titles-lg mt-4 w-fit mx-auto ${playfairDisplay.className} font-light`}
@@ -108,9 +108,9 @@ const Hero: FC = () => {
           animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           transition={{ delay: 0.2, duration: 0.8, ease: "easeOut" }}
         >
-          La historia detrás
+          Historias reales,
           <br />
-          de tus fotografías
+          elegancia natural.
         </motion.h2>
       </div>
 
@@ -119,7 +119,7 @@ const Hero: FC = () => {
         {images.map(
           (
             image,
-            index // Cambié "src" por "image"
+            index, // Cambié "src" por "image"
           ) =>
             index === currentIndex ? (
               <motion.div
@@ -146,7 +146,7 @@ const Hero: FC = () => {
                   />
                 </motion.div>
               </motion.div>
-            ) : null
+            ) : null,
         )}
       </AnimatePresence>
 

@@ -228,9 +228,7 @@ function Footer() {
               <p>Diseñado por</p>
             </div>
             <div>
-              <a href="https://webdesign.arselara.com">
-                : webdesign.arselara.com
-              </a>
+              <a href="https://ux.arselara.com">: ux.arselara.com</a>
             </div>
           </div>
         </motion.div>

@@ -46,7 +46,7 @@ const PresentationSection = () => {
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentIndex((prevIndex) =>
-        prevIndex === images.length - 1 ? 0 : prevIndex + 1
+        prevIndex === images.length - 1 ? 0 : prevIndex + 1,
       );
     }, 3000); // Cambia cada 5 segundos
 
@@ -64,7 +64,7 @@ const PresentationSection = () => {
       // Calculamos el porcentaje de visibilidad del elemento en el viewport
       const visibility = Math.min(
         Math.max((viewportHeight - top) / (0.125 * height), 0),
-        1
+        1,
       );
 
       // Interpolamos entre blanco y rgb(35, 35, 35) según la visibilidad
@@ -125,7 +125,7 @@ const PresentationSection = () => {
           ${playfairDisplay.className}
         `}
           >
-            Las grandes historias son contadas de la mejor manera
+            Tu boda, contada como sucedió
           </motion.h2>
           <motion.div
             initial={{ opacity: 0, y: 50 }} // Estado inicial
@@ -143,11 +143,10 @@ const PresentationSection = () => {
               xl:max-w-[640px]
             "
             >
-              La fotografía de boda no solo captura imágenes, sino emociones,
-              miradas y detalles que cuentan la historia de uno de los días más
-              importantes de tu vida. Cada foto revive la alegría, la conexión y
-              los momentos únicos que perduran más allá del tiempo, para que
-              siempre puedas volver a sentir ese día especial.
+              No necesitas saber posar ni detener la celebración para hacer
+              fotografías. Te acompaño con calma durante la preparación, la
+              ceremonia, los retratos y la fiesta, atento a las miradas, los
+              abrazos y esos momentos que pasan una sola vez.
             </p>
             <p
               className="
@@ -157,7 +156,8 @@ const PresentationSection = () => {
               xl:max-w-[640px]
             "
             >
-              Imágenes que resisten el paso del tiempo y vivirán para siempre...
+              El resultado es una galería elegante y natural, donde se reconocen
+              ustedes, su familia y la historia completa de su día.
             </p>
           </motion.div>
         </div>
@@ -263,7 +263,7 @@ const PresentationSection = () => {
               ${playfairDisplay.className}
             `}
               >
-                No dudes en comunicarte conmigo
+                Consulta tu fecha 2027
               </motion.h2>
               <motion.p
                 initial={{ opacity: 0, y: 50 }} // Estado inicial
