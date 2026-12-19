@@ -57,7 +57,7 @@ export default function Contacto() {
         "service_d07lmdb", // Reemplaza con tu Service ID
         "template_i8er5pd", // Reemplaza con tu Template ID
         form, // Usamos el formulario completo
-        "9Nhr0oYcdiIcOpF6M" // Reemplaza con tu User ID
+        "9Nhr0oYcdiIcOpF6M", // Reemplaza con tu User ID
       )
       .then(
         (result) => {
@@ -68,7 +68,7 @@ export default function Contacto() {
         (error) => {
           console.error(error.text);
           setStatus("Hubo un error al enviar el mensaje.");
-        }
+        },
       );
   };
   // const containerBridge = useRef(null);
@@ -88,7 +88,7 @@ export default function Contacto() {
   const rotateLogo = useTransform(
     scrollYProgressRotate,
     [0, 1],
-    ["0deg", "360deg"]
+    ["0deg", "360deg"],
   );
 
   return (
@@ -111,7 +111,7 @@ export default function Contacto() {
             <h1
               className={`text-clamp-titles-innerpage mt-4 text-nowrap text-center ${playfairDisplay.className} font-light`}
             >
-              Contacto
+              Consulta tu fecha
             </h1>
           </motion.div>
         </motion.section>
@@ -149,7 +149,7 @@ export default function Contacto() {
                       ${playfairDisplay.className}
                     `}
             >
-              Me encantará escuchar más sobre tu próximo evento
+              Me encantará escuchar más sobre tu próxima boda
             </motion.h2>
           </div>
         </section>
@@ -177,7 +177,7 @@ export default function Contacto() {
                     htmlFor="event"
                     className="pr-2 block text-nowrap text-clamp-text-home text-gray-600 leading-relaxed mb-4 font-extralight"
                   >
-                    y mi evento será
+                    y mi boda será
                   </label>
                   <input
                     type="text"
@@ -192,7 +192,7 @@ export default function Contacto() {
                     htmlFor="place"
                     className="pr-2 block text-nowrap text-clamp-text-home text-gray-600 leading-relaxed mb-4 font-extralight"
                   >
-                    en
+                    en (Ciudad o venue)
                   </label>
                   <input
                     type="text"
@@ -293,7 +293,7 @@ export default function Contacto() {
                   htmlFor="message"
                   className="pr-2 block text-clamp-text-home text-gray-600 leading-relaxed mb-4 font-extralight"
                 >
-                  Cuéntame más sobre el evento que planeas
+                  Cuéntame más sobre la boda que planeas
                 </label>
                 <textarea
                   id="message"

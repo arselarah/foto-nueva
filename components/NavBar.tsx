@@ -27,24 +27,22 @@ const Navbar = () => {
   };
 
   useEffect(() => {
-  if (menuOpen) {
-    const scrollY = window.scrollY;
-    document.body.style.top = `-${scrollY}px`;
-    document.body.classList.add("menu-open");
-  } else {
-    const scrollY = document.body.style.top;
-    document.body.classList.remove("menu-open");
-    document.body.style.top = "";
-    window.scrollTo(0, parseInt(scrollY || "0") * -1);
-  }
+    if (menuOpen) {
+      const scrollY = window.scrollY;
+      document.body.style.top = `-${scrollY}px`;
+      document.body.classList.add("menu-open");
+    } else {
+      const scrollY = document.body.style.top;
+      document.body.classList.remove("menu-open");
+      document.body.style.top = "";
+      window.scrollTo(0, parseInt(scrollY || "0") * -1);
+    }
 
-  return () => {
-    document.body.classList.remove("menu-open");
-    document.body.style.top = "";
-  };
-}, [menuOpen]);
-
-
+    return () => {
+      document.body.classList.remove("menu-open");
+      document.body.style.top = "";
+    };
+  }, [menuOpen]);
 
   return (
     <>
@@ -196,7 +194,7 @@ const Navbar = () => {
                   </Link>
                 )}
               </motion.div>
-            )
+            ),
           )}
 
         <div

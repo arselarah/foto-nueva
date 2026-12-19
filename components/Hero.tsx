@@ -1,13 +1,17 @@
 import { useState, useEffect, FC } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
-import { Outfit, Playfair_Display } from "next/font/google";
+import { Outfit, Playfair_Display, Cinzel } from "next/font/google";
 
 const outfit = Outfit({
   subsets: ["latin"],
 });
 
 const playfairDisplay = Playfair_Display({
+  subsets: ["latin"],
+});
+
+const cinzel = Cinzel({
   subsets: ["latin"],
 });
 
@@ -83,27 +87,41 @@ const Hero: FC = () => {
     <div className="hero relative w-full min-h-[500px] h-svh overflow-hidden bg-negro">
       {/* Fondo Oscuro */}
       <div className="absolute inset-0 bg-black opacity-25 z-[9]" />
+      <motion.div
+        className="absolute bottom-20 z-10 text-center w-full "
+        initial={{ opacity: 0, y: 50, filter: "blur(10px)" }}
+        animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+        transition={{ delay: 0.4, duration: 0.8, ease: "easeOut" }}
+      >
+        <button
+          className={`${outfit.className} tracking-wider  font-light text-center text-white bg-white/10 border px-8 py-2 text-sm uppercase`}
+        >
+          Agenda 2027 abierta, Consulta tu fecha
+        </button>
+      </motion.div>
 
       {/* Contenido Fijo (Título) */}
-      <div className="absolute bottom-[5rem] z-[9] text-white w-[90%] xl:w-fit left-1/2 -translate-x-1/2 xl:left-auto xl:right-20 xl:-translate-x-0">
-        <motion.h2
-          className={`${outfit.className} tracking-wider text-xl uppercase font-light text-center`}
+      <div className="absolute top-1/2 -translate-y-1/2  z-[9] text-white w-[90%] xl:w-fit left-1/2 -translate-x-1/2 mix-blend-difference ">
+        {/* <motion.h2
+          className={`${cinzel.className} tracking-wider text-lg uppercase font-light text-center`}
           initial={{ opacity: 0, y: 50, filter: "blur(10px)" }}
           animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           transition={{ delay: 0.1, duration: 0.8, ease: "easeOut" }}
         >
           Arse Lara Fotografía
-        </motion.h2>
+        </motion.h2> */}
         <motion.h1
-          className={`${outfit.className} tracking-wider uppercase font-light text-center`}
+          className={`${outfit.className} tracking-wider font-light text-center text-sm uppercase`}
           initial={{ opacity: 0, y: 50, filter: "blur(10px)" }}
           animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           transition={{ delay: 0.1, duration: 0.8, ease: "easeOut" }}
         >
           Fotógrafo de bodas en Torreón y destino
+          <br></br>
+          Fechas 2027 abiertas
         </motion.h1>
         <motion.h2
-          className={`text-clamp-titles-lg mt-4 w-fit mx-auto ${playfairDisplay.className} font-light`}
+          className={`text-clamp-titles-lg mt-4 w-fit mx-auto text-center ${playfairDisplay.className} font-light`}
           initial={{ opacity: 0, y: 50, filter: "blur(10px)" }}
           animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           transition={{ delay: 0.2, duration: 0.8, ease: "easeOut" }}
@@ -151,7 +169,7 @@ const Hero: FC = () => {
       </AnimatePresence>
 
       {/* Puntos de Navegación */}
-      <motion.div
+      {/* <motion.div
         className="absolute bottom-8 xl:bottom-20 left-1/2 transform -translate-x-1/2 xl:-translate-x-0 xl:left-20 flex gap-2 z-10"
         initial={{ opacity: 0, filter: "blur(10px)" }}
         animate={{ opacity: 1, filter: "blur(0px)" }}
@@ -167,7 +185,7 @@ const Hero: FC = () => {
             aria-label={`Ir a la imagen ${index + 1}`}
           />
         ))}
-      </motion.div>
+      </motion.div> */}
     </div>
   );
 };
