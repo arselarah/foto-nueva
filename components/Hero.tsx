@@ -2,6 +2,7 @@ import { useState, useEffect, FC } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Outfit, Playfair_Display, Cinzel } from "next/font/google";
+import Link from "next/link";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -86,22 +87,10 @@ const Hero: FC = () => {
   return (
     <div className="hero relative w-full min-h-[500px] h-svh overflow-hidden bg-negro">
       {/* Fondo Oscuro */}
-      <div className="absolute inset-0 bg-black opacity-25 z-[9]" />
-      <motion.div
-        className="absolute bottom-20 z-10 text-center w-full "
-        initial={{ opacity: 0, y: 50, filter: "blur(10px)" }}
-        animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-        transition={{ delay: 0.4, duration: 0.8, ease: "easeOut" }}
-      >
-        <button
-          className={`${outfit.className} tracking-wider  font-light text-center text-white bg-white/10 border px-8 py-2 text-sm uppercase`}
-        >
-          Agenda 2027 abierta, Consulta tu fecha
-        </button>
-      </motion.div>
+      <div className="absolute inset-0 bg-black opacity-20 z-[9]" />
 
       {/* Contenido Fijo (Título) */}
-      <div className="absolute top-1/2 -translate-y-1/2  z-[9] text-white w-[90%] xl:w-fit left-1/2 -translate-x-1/2 mix-blend-difference ">
+      <div className="absolute inset-0 pb-16 z-[9] text-[#f6f6f2] w-full flex flex-col items-center justify-end xl:pb-32">
         {/* <motion.h2
           className={`${cinzel.className} tracking-wider text-lg uppercase font-light text-center`}
           initial={{ opacity: 0, y: 50, filter: "blur(10px)" }}
@@ -120,6 +109,7 @@ const Hero: FC = () => {
           <br></br>
           Fechas 2027 abiertas
         </motion.h1>
+
         <motion.h2
           className={`text-clamp-titles-lg mt-4 w-fit mx-auto text-center ${playfairDisplay.className} font-light`}
           initial={{ opacity: 0, y: 50, filter: "blur(10px)" }}
@@ -130,6 +120,19 @@ const Hero: FC = () => {
           <br />
           elegancia natural.
         </motion.h2>
+        <motion.div
+          className="relative text-center w-full pt-12"
+          initial={{ opacity: 0, y: 50, filter: "blur(10px)" }}
+          animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+          transition={{ delay: 0.4, duration: 0.8, ease: "easeOut" }}
+        >
+          <Link
+            href="/contacto"
+            className={`${outfit.className} tracking-wider font-light text-center px-8 py-2 text-sm uppercase hover:bg-white/50 hover:text-negro transition-colors duration-300 backdrop-blur-3x1 bg-white/20`}
+          >
+            Consulta tu fecha
+          </Link>
+        </motion.div>
       </div>
 
       {/* Slider de Imágenes con Framer Motion */}

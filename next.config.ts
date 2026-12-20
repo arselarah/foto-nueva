@@ -8,9 +8,6 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  eslint: {
-    ignoreDuringBuilds: true, // Desactiva ESLint durante el proceso de construcción
-  },
   webpack: (config: Configuration, { isServer }: { isServer: boolean }) => {
     // Añadir regla para optimizar imágenes
     config.module?.rules?.push({

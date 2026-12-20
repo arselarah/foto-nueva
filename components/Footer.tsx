@@ -95,9 +95,8 @@ function Footer() {
                     font-extralight
                 `}
               >
-                Ahora que me conoces un poco más y viste algo de lo que hago; me
-                gustaría saber si puedo ayudarte. No dudes en comunicarte
-                conmigo
+                Bodas en Torreón y destino. Historias reales, elegancia natural.
+                Fechas 2027 abiertas.
               </motion.p>
             </div>
             <motion.div

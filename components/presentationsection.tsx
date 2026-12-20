@@ -285,6 +285,12 @@ const PresentationSection = () => {
                 Ahora que me conoces un poco más y viste algo de lo que hago; me
                 gustaría saber si puedo ayudarte.
               </motion.p>
+              <Link
+                href="/contacto"
+                className={`${outfit.className} tracking-wider font-light text-center px-8 py-2 text-xl uppercase border-2 border-black hover:bg-black hover:text-white transition-colors duration-300 backdrop-blur-3x1 bg-white/20`}
+              >
+                Consulta tu fecha
+              </Link>
             </div>
           </div>
         </article>

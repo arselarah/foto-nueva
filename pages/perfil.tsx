@@ -4,6 +4,7 @@ import { Cinzel, Outfit, Playfair_Display } from "next/font/google";
 import { useRef } from "react";
 import { projects } from "@/data";
 import Card from "@/components/Card";
+import Link from "next/link";
 //import Image from "next/image";
 
 const outfit = Outfit({
@@ -42,7 +43,7 @@ export default function Perfil() {
   const backgroundYHero = useTransform(
     scrollYProgressHero,
     [0, 1],
-    ["0%", "100%"]
+    ["0%", "100%"],
   );
   // const scale = useTransform(scrollYProgress, [0, 1], [2, 1]);
   return (
@@ -62,13 +63,13 @@ export default function Perfil() {
           animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           transition={{ delay: 0.3, duration: 0.8, ease: "easeOut" }}
         >
-          <h1
+          {/* <h1
             className={`text-clamp-titles-innerpage mt-4 text-nowrap text-center ${playfairDisplay.className} font-light`}
           >
-            Arse Lara
-          </h1>
+            Hola, soy Arsenio Lara
+          </h1> */}
           <div className="relative w-full flex flex-row justify-around mx-auto">
-            {["F", "O", "T", "O", "G", "R", "A", "F", "Í", "A"].map(
+            {/* {["F", "O", "T", "O", "G", "R", "A", "F", "Í", "A"].map(
               (text, idx) => (
                 <p
                   key={idx}
@@ -76,9 +77,9 @@ export default function Perfil() {
                 >
                   {text}
                 </p>
-              )
-            )}
-            {/* <p >FOTOGRAFÍA</p> */}
+              ),
+            )} */}
+            {/* <p>Fotografo bodas en Torreón y destino</p> */}
           </div>
         </motion.div>
       </motion.section>
@@ -101,7 +102,9 @@ export default function Perfil() {
               ${playfairDisplay.className}
             `}
           >
-            Hola, soy Arsenio Lara, fotógrafo mexicano
+            Hola, soy Arsenio Lara.
+            <br />
+            Fotógrafo de bodas en Torreón y destino
           </motion.h2>
         </div>
       </section>
@@ -111,7 +114,7 @@ export default function Perfil() {
               pb-[2rem] md:pb-[5rem] max-w-[1920px] mx-auto"
       >
         <div
-          className={`${outfit.className} font-extralight relative mx-auto 2xl:mx-0 2xl:sticky 2xl:top-1/2 2xl:-translate-y-1/2 max-w-[40rem] 2xl:pr-16 2xl:mt-[30vw] 2xl:mb-[11vw]`}
+          className={`${outfit.className} font-extralight relative mx-auto 2xl:mx-0 2xl:sticky 2xl:top-1/2 2xl:-translate-y-1/2 max-w-[40rem] 2xl:pr-16 2xl:mt-[30vw] 2xl:mb-[11vw] z-10`}
           // style={{ opacity: scrollYProgress }}
         >
           <p
@@ -122,9 +125,9 @@ export default function Perfil() {
               mb-4
             "
           >
-            Licenciado en Administración de Empresas, diseñador y programador
-            web de medio tiempo. Algo de documentalista, fotógrafo de retratos,
-            bodas y otros eventos.
+            Desde 2015 documento bodas con un enfoque de historias reales y
+            elegancia natural: sin poses forzadas, sin detener la celebración y
+            con atención a los momentos que pasan una sola vez.
           </p>
           <p
             className="
@@ -135,20 +138,27 @@ export default function Perfil() {
               xl:max-w-[640px]
             "
           >
-            Pero sobre todo me gusta mirar a los ojos a quien estoy
-            fotografiando y sentir que puedo conocer más de la persona que tengo
-            frente a mí.
+            Quiero que al ver tu galería te reconozcas y recuerdes cómo se
+            sintió estar ahí.
           </p>
+          
           <p
             className="
               text-clamp-text-home
               text-gray-600
               leading-relaxed
               xl:max-w-[640px]
+              mb-20
             "
           >
-            La historia que está detrás de tus fotografías...
+            Fotografo bodas en Torreón y destino. Fechas 2027 abiertas.
           </p>
+          <Link
+            href="/contacto"
+            className={`${outfit.className} tracking-wider font-light text-center px-8 py-2 text-xl uppercase border-2 border-black hover:bg-black hover:text-white transition-colors duration-300 backdrop-blur-3x1 bg-white/20`}
+          >
+            Consulta tu fecha
+          </Link>
         </div>
         <main className="relative">
           {projects.map((project, i) => {

@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
     "start": "next start",
-    "export": "next build && next export"
+    "export": "next build --webpack"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
@@ -14,10 +14,10 @@
     "@studio-freight/lenis": "^1.0.42",
     "framer-motion": "^11.11.9",
     "locomotive-scroll": "^4.1.4",
-    "next": "^15.0.4",
+    "next": "^16.5.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "sharp": "^0.33.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@types/gsap": "^1.20.2",
@@ -26,7 +26,7 @@
     "@types/react-dom": "^18",
     "@types/webpack": "^5.28.5",
     "file-loader": "^6.2.0",
-    "image-webpack-loader": "^8.0.1",
+    "image-webpack-loader": "^1.8.0",
     "postcss": "^8",
     "prettier": "^3.4.1",
     "tailwindcss": "^3.4.1",
