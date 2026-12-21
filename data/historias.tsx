@@ -21,8 +21,7 @@ export const historia: Historia[] = [
   {
     id: 1,
     title: "Ana & Pepe",
-    shortText:
-      '"Podrán cortar todas las flores, pero no podrán detener la primavera".',
+    shortText: "Torreón, Coahuila. Centro Cultural Casa Mudejar",
     imageUrl: "/assets/historias/ana&pepe/ana-pepe-1.webp",
     imageUrl2: "/assets/historias/ana&pepe/ana-pepe-11.webp",
     imageUrl3: "/assets/historias/ana&pepe/ana-pepe-21.webp",
@@ -39,8 +38,7 @@ export const historia: Historia[] = [
   {
     id: 2,
     title: "Francisco & Mariana",
-    shortText:
-      '"Creo que lo bello no es una sustancia en sí sino tan sólo un dibujo de sombras, un juego de claroscuros producido por yuxtaposición de diferentes sustancias".',
+    shortText: "Torreón, Coahuila. Parroquia de los Ángeles",
     imageUrl: "/assets/historias/francisco&mariana/mariana-francisco-5.webp",
     imageUrl2: "/assets/historias/francisco&mariana/mariana-francisco-2.webp",
     imageUrl3: "/assets/historias/francisco&mariana/mariana-francisco-01.webp",
@@ -57,7 +55,7 @@ export const historia: Historia[] = [
   {
     id: 3,
     title: "Naima & Julio",
-    shortText: "“Estar contigo o no estar contigo es la medida de mi tiempo”.",
+    shortText: "Torreón, Coahuila. Parque Fundadores.",
     imageUrl: "/assets/historias/naima&julio/naima-julio-4.webp",
     imageUrl2: "/assets/historias/naima&julio/naima-julio-8.webp",
     imageUrl3: "/assets/historias/naima&julio/naima-julio-1.webp",
@@ -75,7 +73,7 @@ export const historia: Historia[] = [
     id: 4,
     title: "Marlen & Rafa",
     shortText:
-      "“La fotografía toma un instante fuera del tiempo, alterando la vida manteniéndola quieta”.",
+      "Torreón, Coahuila. Parroquia de la Virgen María de la Medalla Milagrosa.",
     imageUrl: "/assets/historias/marlen&rafa/marlen-rafa-2.webp",
     imageUrl2: "/assets/historias/marlen&rafa/marlen-rafa-8.webp",
     imageUrl3: "/assets/historias/marlen&rafa/marlen-rafa-1.webp",

@@ -31,7 +31,7 @@ export default function Contacto() {
 
     // Obtención de los valores
     const name = formData.get("name") as string | null;
-    const event = formData.get("event") as string | null;
+    // const event = formData.get("event") as string | null;
     const place = formData.get("place") as string | null;
     const date = formData.get("date") as string | null;
 
@@ -48,7 +48,7 @@ export default function Contacto() {
     const message = formData.get("message") as string | null;
 
     // Validación genérica para campos requeridos
-    if (!name || !event || !place || !date) {
+    if (!name || !place || !date) {
       throw new Error("Todos los campos obligatorios deben estar completos.");
     }
 
@@ -172,7 +172,7 @@ export default function Contacto() {
                     className="w-full px-4 py-1 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-transparent  border-b border-t-0 border-r-0 border-l-0 rounded-none border-zinc-800"
                   />
                 </div>
-                <div className="flex">
+                {/* <div className="flex">
                   <label
                     htmlFor="event"
                     className="pr-2 block text-nowrap text-clamp-text-home text-gray-600 leading-relaxed mb-4 font-extralight"
@@ -186,13 +186,13 @@ export default function Contacto() {
                     required
                     className="w-full px-4 py-1 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-transparent  border-b border-t-0 border-r-0 border-l-0 rounded-none border-zinc-800"
                   />
-                </div>
+                </div> */}
                 <div className="flex">
                   <label
                     htmlFor="place"
                     className="pr-2 block text-nowrap text-clamp-text-home text-gray-600 leading-relaxed mb-4 font-extralight"
                   >
-                    en (Ciudad o venue)
+                    y mi boda será en (Ciudad o venue)
                   </label>
                   <input
                     type="text"
@@ -288,7 +288,7 @@ export default function Contacto() {
                 </div>
               </div> */}
 
-              <div className="grow w-full text-center pt-8">
+              <div className="grow w-full text-center py-8">
                 <label
                   htmlFor="message"
                   className="pr-2 block text-clamp-text-home text-gray-600 leading-relaxed mb-4 font-extralight"
@@ -304,12 +304,12 @@ export default function Contacto() {
                 ></textarea>
               </div>
 
-              <div className="flex justify-center">
+              <div className="flex justify-center ">
                 <button
                   type="submit"
-                  className="w-40 bg-black text-white font-medium py-[0.65rem] px-[1.4rem] rounded-[50vw] transition duration-300 border-black border-2 hover:bg-button-gradient hover:text-black"
+                  className="tracking-wider font-light text-center px-8 py-2 text-xl uppercase border-2 border-black hover:bg-black hover:text-white transition-colors duration-300 backdrop-blur-3x1 bg-white/20 mx-auto block w-fit"
                 >
-                  Enviar
+                  Consultar disponibilidad
                 </button>
               </div>
             </form>

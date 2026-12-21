@@ -228,9 +228,7 @@ function MasonryHome() {
       mix-blend-difference
     `}
         >
-          Momentos
-          <br />
-          que inspiran
+          Preparación, ceremonia, retratos y fiesta.
         </h2>
       </motion.article>
       <article className="masonry-gallery-main-container w-full px-6 md:px-20 pb-[5rem] md:pb-[10rem]">

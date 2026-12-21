@@ -274,7 +274,7 @@ const PresentationSection = () => {
             text-clamp-text-home-lg
             text-gray-600
             leading-relaxed
-            mb-4
+            mb-10
             xl:max-w-[640px]
             text-center
             mx-auto
@@ -282,12 +282,12 @@ const PresentationSection = () => {
             font-extralight
             `}
               >
-                Ahora que me conoces un poco más y viste algo de lo que hago; me
-                gustaría saber si puedo ayudarte.
+                Cuéntame tu fecha, ciudad o venue y un poco de su historia.
+                Reviso disponibilidad para bodas en Torreón y destino.
               </motion.p>
               <Link
                 href="/contacto"
-                className={`${outfit.className} tracking-wider font-light text-center px-8 py-2 text-xl uppercase border-2 border-black hover:bg-black hover:text-white transition-colors duration-300 backdrop-blur-3x1 bg-white/20`}
+                className={`${outfit.className} tracking-wider font-light text-center px-8 py-2 text-xl uppercase border-2 border-black hover:bg-black hover:text-white transition-colors duration-300 backdrop-blur-3x1 bg-white/20 mx-auto block w-fit`}
               >
                 Consulta tu fecha
               </Link>

@@ -70,8 +70,7 @@ function HorizontalScroll() {
           transition={{ duration: 0.8, ease: "easeOut" }} // Duración y tipo de transición
           className={`text-clamp-titles-lg text-white px-6 xl:px-20 py-[5rem] xl:py-[10rem] ${playfairDisplay.className} `}
         >
-          Así inician
-          <br /> las grandes historias
+          Historias de boda
         </motion.h2>
       </article>
 
@@ -133,7 +132,7 @@ function HorizontalScroll() {
                           href={`/historias/${historia.url}`}
                           className="relative text-white pt-4 font-extralight inline-block link-decorado text-xl"
                         >
-                          Ver más
+                          Ver historia completa
                         </Link>
                       </div>
                     </motion.div>
