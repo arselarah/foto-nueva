@@ -83,7 +83,7 @@ export default function Perfil() {
           </div>
         </motion.div>
       </motion.section>
-      <section ref={containerHero}>
+      <section ref={containerHero} className="bg-[#f2f2ee]">
         <div>
           <motion.h2
             initial={{ opacity: 0, y: 50 }}
@@ -91,15 +91,15 @@ export default function Perfil() {
             viewport={{ once: true, amount: 1 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
             className={`
-              text-clamp-titles-lg
+              text-clamp-titles
               text-black
               text-center
               px-6 md:px-20
               pt-[5rem] md:pt-[10rem]
-              pb-[2rem] md:pb-[5rem]
+              pb-[10rem] md:pb-[15rem]
               mx-auto
               max-w-[1280px]
-              ${playfairDisplay.className}
+              ${cinzel.className}
             `}
           >
             Hola, soy Arsenio Lara.
@@ -111,7 +111,7 @@ export default function Perfil() {
       <article
         className="relative px-6 md:px-20
               pt-[5rem] md:pt-[10rem]
-              pb-[2rem] md:pb-[5rem] max-w-[1920px] mx-auto"
+              pb-[10rem] md:pb-[15rem] max-w-[1920px] mx-auto"
       >
         <div
           className={`${outfit.className} font-extralight relative mx-auto 2xl:mx-0 2xl:sticky 2xl:top-1/2 2xl:-translate-y-1/2 max-w-[40rem] 2xl:pr-16 2xl:mt-[30vw] 2xl:mb-[11vw] z-10`}
