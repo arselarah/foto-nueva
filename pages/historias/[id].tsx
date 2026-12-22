@@ -8,13 +8,17 @@ import { GetStaticPaths, GetStaticProps } from "next";
 import Page from "@/components/page";
 import Image from "next/image";
 import { motion, useTransform, useScroll } from "framer-motion";
-import { Outfit, Playfair_Display } from "next/font/google";
+import { Outfit, Playfair_Display, Cinzel } from "next/font/google";
 
 const outfit = Outfit({
   subsets: ["latin"],
 });
 
 const playfairDisplay = Playfair_Display({
+  subsets: ["latin"],
+});
+
+const cinzel = Cinzel({
   subsets: ["latin"],
 });
 
@@ -238,7 +242,7 @@ const HistoriaPage = ({ historiaAll }: HistoriaProps) => {
             </motion.div>
             <div className="fixed w-full h-full inset-0 top-0 left-0 flex justify-start items-end mix-blend-difference">
               <motion.span
-                className={`${playfairDisplay.className} text-clamp-xl text-negro z-10 opacity-10 leading-[1] text-nowrap inline`}
+                className={`${cinzel.className} text-clamp-xl text-negro z-10 opacity-10 leading-[1] text-nowrap inline`}
                 style={{ marginLeft: positionLetters }}
               >
                 {historiaAll.title}
