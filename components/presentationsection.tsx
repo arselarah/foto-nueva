@@ -8,7 +8,7 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 import { gsap } from "gsap";
-import { Outfit, Playfair_Display } from "next/font/google";
+import { Outfit, Playfair_Display, Cinzel } from "next/font/google";
 import MasonryHome from "./MasonryHome";
 import HorizontalScroll from "./HorizontalScroll";
 import { historia, Historia } from "@/data/historias";
@@ -18,6 +18,10 @@ const outfit = Outfit({
 });
 
 const playfairDisplay = Playfair_Display({
+  subsets: ["latin"],
+});
+
+const cinzel = Cinzel({
   subsets: ["latin"],
 });
 
@@ -122,7 +126,7 @@ const PresentationSection = () => {
           leading-relaxed
           mb-4
           xl:max-w-[640px]
-          ${playfairDisplay.className}
+          ${cinzel.className}
         `}
           >
             Tu boda, contada como sucedió
@@ -260,7 +264,7 @@ const PresentationSection = () => {
               pb-[2rem] md:pb-[5rem]
               mx-auto
               max-w-[1280px]
-              ${playfairDisplay.className}
+              ${cinzel.className}
             `}
               >
                 Consulta tu fecha 2027
