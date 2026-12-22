@@ -109,7 +109,7 @@ export default function Contacto() {
             transition={{ delay: 0.3, duration: 0.8, ease: "easeOut" }}
           >
             <h1
-              className={`text-clamp-titles-innerpage mt-4 text-nowrap text-center ${playfairDisplay.className} font-light`}
+              className={`text-clamp-titles-innerpage mt-4 text-nowrap text-center ${cinzel.className} font-light`}
             >
               Consulta tu fecha
             </h1>
@@ -146,7 +146,7 @@ export default function Contacto() {
                       pb-[2rem] md:pb-[5rem]
                       mx-auto
                       max-w-[1280px]
-                      ${playfairDisplay.className}
+                      ${cinzel.className}
                     `}
             >
               Me encantará escuchar más sobre tu próxima boda

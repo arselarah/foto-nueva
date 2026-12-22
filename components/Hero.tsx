@@ -111,7 +111,7 @@ const Hero: FC = () => {
         </motion.h1>
 
         <motion.h2
-          className={`text-clamp-titles-lg mt-4 w-fit mx-auto text-center ${cinzel.className} font-light uppercase`}
+          className={`text-clamp-titles-innerpage mt-4 w-fit mx-auto text-center ${cinzel.className} font-light uppercase`}
           initial={{ opacity: 0, y: 50, filter: "blur(10px)" }}
           animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           transition={{ delay: 0.2, duration: 0.8, ease: "easeOut" }}

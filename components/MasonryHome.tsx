@@ -2,9 +2,12 @@ import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { Playfair_Display } from "next/font/google";
+import { Playfair_Display, Cinzel} from "next/font/google";
 
 const playfairDisplay = Playfair_Display({
+  subsets: ["latin"],
+});
+const cinzel = Cinzel({
   subsets: ["latin"],
 });
 
@@ -217,15 +220,15 @@ function MasonryHome() {
         className="
     slider-horizontal_cabecera
     masonry-gallery-main-container_title
+    pt-[10rem] xl:pt-[15rem]
   "
       >
         <h2
           className={`
-      text-clamp-titles-lg
-      text-white
+      text-clamp-titles
+      text-negro
       px-6 md:px-20 pt-[5rem] md:pt-[10rem]
-      ${playfairDisplay.className}
-      mix-blend-difference
+      ${cinzel.className}
     `}
         >
           Preparación, ceremonia, retratos y fiesta.

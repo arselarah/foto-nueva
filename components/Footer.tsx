@@ -45,8 +45,8 @@ function Footer() {
         pt-20 xl:pt-40
         pb-0 xl:pb-0
         h-screen xl:h-[70vh] max-h-[960px]
-        bg-negro
-        text-white
+        bg-[#f2f2ee]
+        text-negro
       "
       >
         <motion.div
@@ -55,7 +55,7 @@ function Footer() {
         >
           <div className="logo_footer relative w-fit pt-[5rem] xl:pt-[10rem] pb-[2.5rem] xl:pb-[5rem] flex flex-col items-center mx-auto">
             <Image
-              src="/assets/logo-white.svg" // Usa el color del logo según el estado del header
+              src="/assets/logo-black.svg" // Usa el color del logo según el estado del header
               alt="Logo Arse Lara"
               width={65}
               height={65}
@@ -115,7 +115,7 @@ function Footer() {
                 <h3
                   className={`
                     text-clamp-text-home-lg
-                    ${playfairDisplay.className}
+                    ${cinzel.className}
                     pb-4
                     leading-relaxed
                 `}
@@ -147,7 +147,7 @@ function Footer() {
                 <h3
                   className={`
                     text-clamp-text-home-lg
-                    ${playfairDisplay.className}
+                    ${cinzel.className}
                     pb-4
                     leading-relaxed
                 `}

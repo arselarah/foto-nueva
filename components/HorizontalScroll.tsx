@@ -4,10 +4,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
-import { Outfit, Playfair_Display } from "next/font/google";
+import { Outfit, Playfair_Display, Cinzel } from "next/font/google";
 import { historia, Historia } from "@/data/historias";
 
 const outfit = Outfit({
+  subsets: ["latin"],
+});
+
+const cinzel = Cinzel({
   subsets: ["latin"],
 });
 
@@ -68,7 +72,7 @@ function HorizontalScroll() {
           whileInView={{ opacity: 1, y: 0 }} // Cuando entra al viewport
           viewport={{ once: true, amount: 1 }} // Configuración del viewport
           transition={{ duration: 0.8, ease: "easeOut" }} // Duración y tipo de transición
-          className={`text-clamp-titles-lg text-white px-6 xl:px-20 py-[5rem] xl:py-[10rem] ${playfairDisplay.className} `}
+          className={`text-clamp-titles text-negro px-6 xl:px-20 py-[5rem] xl:py-[10rem] ${cinzel.className} `}
         >
           Historias de boda
         </motion.h2>
@@ -120,7 +124,7 @@ function HorizontalScroll() {
                       className="absolute bottom-[5%] lg:bottom-[10%] left-[5%] lg:left-[10%] flex flex-col max-w-[480px] px-0 md:pr-5 pt-4 md:pt-0 pb-8 md:pb-0 bg-transparent pointer-events-none"
                     >
                       <h3
-                        className={`text-white text-clamp-titles  ${playfairDisplay.className}`}
+                        className={`text-white text-clamp-titles  ${cinzel.className}`}
                       >
                         {historia.title}
                       </h3>

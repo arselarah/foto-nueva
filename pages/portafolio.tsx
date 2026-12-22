@@ -36,7 +36,7 @@ export default function portafolio() {
             transition={{ delay: 0.3, duration: 0.8, ease: "easeOut" }}
           >
             <h1
-              className={`text-clamp-titles-innerpage mt-4 text-nowrap text-center ${playfairDisplay.className} font-light`}
+              className={`text-clamp-titles-innerpage mt-4 text-nowrap text-center ${cinzel.className} font-light`}
             >
               Portafolio
             </h1>

@@ -2,9 +2,12 @@ import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { Playfair_Display } from "next/font/google";
+import { Playfair_Display, Cinzel } from "next/font/google";
 
 const playfairDisplay = Playfair_Display({
+  subsets: ["latin"],
+});
+const cinzel = Cinzel({
   subsets: ["latin"],
 });
 

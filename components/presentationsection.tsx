@@ -43,8 +43,9 @@ const images: string[] = [
 
 const PresentationSection = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [bgColor, setBgColor] = useState("rgb(255, 255, 255)"); // Color inicial
+  const [bgColor, setBgColor] = useState("rgb(242, 242, 238)"); // Color inicial
   const changeColorRef = useRef<HTMLDivElement>(null); // Ref al div de cambio de color
+const enableBackgroundColorScroll = false;
 
   // Cambia al siguiente slide automáticamente cada 5 segundos
   useEffect(() => {
@@ -59,26 +60,26 @@ const PresentationSection = () => {
 
   // Función para manejar el cambio de color del fondo
   useEffect(() => {
-    const handleScroll = () => {
-      if (!changeColorRef.current) return;
+  if (!enableBackgroundColorScroll) return;
 
-      const { top, height } = changeColorRef.current.getBoundingClientRect();
-      const viewportHeight = window.innerHeight;
+  const handleScroll = () => {
+    if (!changeColorRef.current) return;
 
-      // Calculamos el porcentaje de visibilidad del elemento en el viewport
-      const visibility = Math.min(
-        Math.max((viewportHeight - top) / (0.125 * height), 0),
-        1,
-      );
+    const { top, height } = changeColorRef.current.getBoundingClientRect();
+    const viewportHeight = window.innerHeight;
 
-      // Interpolamos entre blanco y rgb(35, 35, 35) según la visibilidad
-      const colorValue = Math.round(255 - visibility * (255 - 35));
-      setBgColor(`rgb(${colorValue}, ${colorValue}, ${colorValue})`);
-    };
+    const visibility = Math.min(
+      Math.max((viewportHeight - top) / (0.125 * height), 0),
+      1,
+    );
 
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+    const colorValue = Math.round(246 - visibility * (246 - 35));
+    setBgColor(`rgb(${colorValue}, ${colorValue}, ${colorValue})`);
+  };
+
+  window.addEventListener("scroll", handleScroll);
+  return () => window.removeEventListener("scroll", handleScroll);
+}, []);
 
   const containerBridge = useRef(null);
   const { scrollYProgress: scrollYProgress2 } = useScroll({
@@ -121,7 +122,7 @@ const PresentationSection = () => {
             viewport={{ once: true, amount: 1 }} // Configuración del viewport
             transition={{ duration: 0.8, ease: "easeOut" }} // Duración y tipo de transición
             className={`
-          text-clamp-titles-lg
+          text-clamp-titles
           text-black
           leading-relaxed
           mb-4

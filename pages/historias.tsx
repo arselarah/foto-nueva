@@ -25,7 +25,7 @@ export default function historias() {
     <>
       <Page>
         <motion.section
-          className="hero relative w-full min-h-[350px] h-[25svh] overflow-hidden flex justify-center items-center bg-[#f6f6f2] z-[1]"
+          className="hero hero relative w-full min-h-[500px] h-[50svh] overflow-hidden flex justify-center items-center bg-[#f6f6f2] z-[1]"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
@@ -39,7 +39,7 @@ export default function historias() {
             transition={{ delay: 0.3, duration: 0.8, ease: "easeOut" }}
           >
             <h1
-              className={`text-clamp-titles-innerpage mt-4 text-nowrap text-center ${playfairDisplay.className} font-light`}
+              className={`text-clamp-titles-innerpage mt-4 text-nowrap text-center ${cinzel.className} font-light`}
             >
               Historias
             </h1>
@@ -47,7 +47,7 @@ export default function historias() {
         </motion.section>
 
         <section className=" relative  ">
-          <article className=" w-full h-auto grid grid-cols-2 xl:grid-cols-3 xl:grid-rows-2 pt-[5rem] md:pt-[10rem] pb-[2rem] md:pb-[5rem] gap-0">
+          <article className=" w-full h-auto grid grid-cols-2 xl:grid-cols-3 xl:grid-rows-2 pt-[5rem] md:pt-[10rem] pb-[10rem] md:pb-[15rem] gap-0">
             {historiaAll.map((historiaAll) => (
               <div
                 key={historiaAll.id}
