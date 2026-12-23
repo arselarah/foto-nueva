@@ -41,8 +41,24 @@ export default function historias() {
             <h1
               className={`text-clamp-titles-innerpage mt-4 text-nowrap text-center ${cinzel.className} font-light`}
             >
-              Historias
+              HISTORIAS DE BODA
             </h1>
+            <p
+              className={`
+            text-clamp-text-home-lg
+            text-gray-600
+            leading-relaxed
+            mb-10
+            xl:max-w-[820px]
+            text-center
+            mx-auto
+            ${outfit.className}
+            font-extralight
+            `}
+            >
+              Bodas reales en Torreón y destino, contadas de principio a fin:
+              preparación, ceremonia, retratos y fiesta.
+            </p>
           </motion.div>
         </motion.section>
 
@@ -83,6 +99,64 @@ export default function historias() {
                 </div>
               </div>
             ))}
+          </article>
+        </section>
+        <section>
+          <article
+            className="
+          px-6 xl:px-20 pb-[5rem] xl:pb-[10rem]
+        "
+          >
+            <div>
+              <div>
+                <motion.h2
+                  initial={{ opacity: 0, y: 50 }} // Estado inicial
+                  whileInView={{ opacity: 1, y: 0 }} // Cuando entra al viewport
+                  viewport={{ once: true, amount: 1 }} // Configuración del viewport
+                  transition={{ duration: 0.8, ease: "easeOut" }} // Duración y tipo de transición
+                  className={`
+              text-clamp-titles-lg
+              text-black
+              text-center
+              px-6 md:px-20
+              pt-[5rem] md:pt-[10rem]
+              pb-[2rem] md:pb-[5rem]
+              mx-auto
+              max-w-[1280px]
+              ${cinzel.className}
+            `}
+                >
+                  ¿SU BODA PODRÍA SER LA SIGUIENTE HISTORIA?
+                </motion.h2>
+                <motion.p
+                  initial={{ opacity: 0, y: 50 }} // Estado inicial
+                  whileInView={{ opacity: 1, y: 0 }} // Cuando entra al viewport
+                  viewport={{ once: true, amount: 1 }} // Configuración del viewport
+                  transition={{ duration: 0.8, ease: "easeOut" }} // Duración y tipo de transición
+                  className={`
+            text-clamp-text-home-lg
+            text-gray-600
+            leading-relaxed
+            mb-10
+            xl:max-w-[820px]
+            text-center
+            mx-auto
+            ${outfit.className}
+            font-extralight
+            `}
+                >
+                  Cuéntenme su fecha, ciudad o venue y un poco de su historia.
+                  Reviso disponibilidad para bodas en Torreón y destino. Fechas
+                  2027 abiertas.
+                </motion.p>
+                <Link
+                  href="/contacto"
+                  className={`${outfit.className} tracking-wider font-light text-center px-8 py-2 text-xl uppercase border-2 border-black hover:bg-black hover:text-white transition-colors duration-300 backdrop-blur-3x1 bg-white/20 mx-auto block w-fit`}
+                >
+                  Consulta tu fecha
+                </Link>
+              </div>
+            </div>
           </article>
         </section>
       </Page>
